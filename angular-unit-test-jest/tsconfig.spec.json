@@ -8,7 +8,9 @@
     // ],
     
     "module": "ES2022",
-    "esModuleInterop": true,
+    "esModuleInterop": true, // permite la interoperabilidad entre módulos CommonJS y ES6, lo que facilita la importación de módulos.
+    // habilita la emisión de metadatos de decoradores, lo que permite a Angular y otras bibliotecas utilizar la reflexión para obtener información sobre los tipos y las dependencias. (Inyección de dependencias)
+    // "emitDecoratorMetadata": true,
     "types": ["jest"]
   },
   "include": [

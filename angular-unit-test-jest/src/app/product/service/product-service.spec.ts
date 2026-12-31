@@ -4,22 +4,21 @@ import { ProductService } from './product-service';
 describe('ProductService', () => {
   let service: ProductService;
 
-  // beforeEach(() => {
-  //   TestBed.configureTestingModule({});
-  //   service = TestBed.inject(ProductService);
-  // });
-
-  // it('should be created', () => {
-  //   expect(service).toBeTruthy();
-  // });
-
-
   beforeEach(() => {
+
+    // TestBed es una utilidad que permite crear un entorno de pruebas
+    // que reproduce parte del funcionamiento del framework Angular.
+    // indicando que queremos configurar un módulo de pruebas que tenga disponible ProductService.
     TestBed.configureTestingModule({
       providers: [ProductService]
     });
 
+    // Solicitamos una instancia del servicio a través del sistema de inyección de dependencias de Angular.
     service = TestBed.inject(ProductService);
+
+    // ¿Siempre debemos utilizar TestBed?
+    // Si una clase no depende de Angular ni de su sistema de inyección de dependencias,
+    // puedes instanciarla directamente. const service = new ProductService();
   });
 
   it('should be created', () => {

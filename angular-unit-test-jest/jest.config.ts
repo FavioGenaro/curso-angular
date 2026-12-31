@@ -7,5 +7,7 @@ export default {
   setupFilesAfterEnv: ['<rootDir>/setup-jest.ts'],
   testMatch: ['<rootDir>/src/**/*.spec.ts'],
   testPathIgnorePatterns: ['/node_modules/', '/dist/'],
+  collectCoverage: true,
+  coverageReporters: ['html', 'text-summary'],
   coverageDirectory: 'coverage',
 } satisfies Config;
